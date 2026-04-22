@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-bg: #fcfcfc; /* Clean Snow */
+  --primary-text: #1e293b; /* Slate 800 */
+}
+
+.dark {
+  --primary-bg: #0f172a; /* Slate 900 */
+  --primary-text: #f1f5f9; /* Slate 100 */
+}
+
+body {
+  @apply bg-[var(--primary-bg)] text-[var(--primary-text)] transition-colors duration-300;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
